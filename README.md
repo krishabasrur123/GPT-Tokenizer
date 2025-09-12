@@ -41,3 +41,6 @@ Install required Python packages using pip:
 
 ```bash
 pip install regex langchain requests
+
+### Running the files
+Run the tokenization.ipynb file
