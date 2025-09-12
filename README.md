@@ -10,6 +10,9 @@ The goal of this project is to implement a **phrase-aware tokenizer** that can:
 
 This can be useful for NLP preprocessing, building custom tokenizers, or preparing text for models that need phrase-level awareness.
 
+
+## Vision
+##### Standard BPE (Byte-Pair Encoding) methods often operate at the character or subword level, iteratively merging the most frequent pairs of symbols across the entire corpus. While this approach is effective for creating a compact vocabulary, it can become computationally expensive, especially on large text datasets, because each merge requires scanning the corpus repeatedly and updating frequency counts. Additionally, BPE treats all sequences uniformly, ignoring the semantic or syntactic structure of language, which means common multi-word expressions such as "ice cream" or "peanut butter and jelly" may be split into multiple subwords, reducing tokenization efficiency and interpretability. A phrase-aware tokenizer, on the other hand, leverages a pre-built dictionary of multi-word phrases and performs word-level, greedy matching. By recognizing and keeping frequent phrases intact, it can consume multiple words in a single step, reducing the number of operations needed. Combined with fast set lookups for phrase existence and a fallback regex for unmatched text, this approach avoids unnecessary splitting and repeated scanning. In practice, this means that phrase-aware tokenization can be significantly faster and more semantically meaningful, particularly for text containing common idiomatic expressions or compound nouns.
 ---
 
 ## What Has Been Done So Far
