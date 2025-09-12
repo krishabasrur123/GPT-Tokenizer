@@ -44,3 +44,10 @@ pip install regex langchain requests
 
 ### Running the files
 Run the tokenization.ipynb file
+```
+## Credits / Acknowledgments
+
+- Parts of the tokenizer code, including the encoder and decoder logic, are inspired by [karpathy/minBPE](https://github.com/karpathy/minbpe).  
+- The GPT-2 regex pattern used for fallback tokenization is adapted from the official [GPT-2 GitHub repository](https://github.com/openai/gpt-2).  
+
+
